@@ -8,12 +8,17 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Data\LoginRecords.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Data\LoginRecords.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Auditing\" />
-    <Folder Include="Data\" />
-    <Folder Include="Services\" />
-    <Folder Include="Interfaces\" />
-    <Folder Include="Policies\" />
-    <Folder Include="Repositories\" />
   </ItemGroup>
 
 </Project>
