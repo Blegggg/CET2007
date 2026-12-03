@@ -1,0 +1,17 @@
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\LoginSecurityMonitor.exe
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\LoginSecurityMonitor.deps.json
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\LoginSecurityMonitor.runtimeconfig.json
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\LoginSecurityMonitor.runtimeconfig.dev.json
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\LoginSecurityMonitor.dll
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\LoginSecurityMonitor.pdb
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.AssemblyInfoInputs.cache
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.AssemblyInfo.cs
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.csproj.CoreCompileInputs.cache
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.dll
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\refint\LoginSecurityMonitor.dll
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.pdb
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSecurityMonitor.genruntimeconfig.cache
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\ref\LoginSecurityMonitor.dll
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\obj\Debug\net10.0\LoginSec.5EF1B360.Up2Date
+C:\Users\Micke\source\repos\LoginSecurityMonitor\LoginSecurityMonitor\bin\Debug\net10.0\Data\LoginRecords.json
