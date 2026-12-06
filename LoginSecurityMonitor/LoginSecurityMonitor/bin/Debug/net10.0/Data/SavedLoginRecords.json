@@ -1,0 +1,184 @@
+[
+  {
+    "RecordId": 1,
+    "Username": "alex",
+    "LoginTime": "2026-12-01T09:00:00",
+    "IpAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 2,
+    "Username": "alex",
+    "LoginTime": "2026-12-01T09:02:00",
+    "IpAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 3,
+    "Username": "alex",
+    "LoginTime": "2026-12-01T09:04:00",
+    "IpAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 4,
+    "Username": "alex",
+    "LoginTime": "2026-12-01T09:05:00",
+    "IpAddress": "192.0.2.10",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 5,
+    "Username": "james",
+    "LoginTime": "2026-12-01T10:00:00",
+    "IpAddress": "192.0.2.20",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 6,
+    "Username": "james",
+    "LoginTime": "2026-12-01T10:01:00",
+    "IpAddress": "192.0.2.20",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 7,
+    "Username": "sarah",
+    "LoginTime": "2026-12-01T10:15:00",
+    "IpAddress": "192.0.2.30",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 8,
+    "Username": "Bleg",
+    "LoginTime": "2026-12-01T11:00:00",
+    "IpAddress": "192.0.2.40",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 9,
+    "Username": "BLEG",
+    "LoginTime": "2026-12-01T11:03:00",
+    "IpAddress": "192.0.2.40",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 10,
+    "Username": "bleg",
+    "LoginTime": "2026-12-01T11:06:00",
+    "IpAddress": "192.0.2.41",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 11,
+    "Username": "bleg",
+    "LoginTime": "2026-12-01T11:08:00",
+    "IpAddress": "192.0.2.41",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 12,
+    "Username": "tom",
+    "LoginTime": "2026-12-01T20:00:00",
+    "IpAddress": "192.0.2.50",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 13,
+    "Username": "tom",
+    "LoginTime": "2026-12-01T08:00:00",
+    "IpAddress": "192.0.2.50",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 14,
+    "Username": "tom",
+    "LoginTime": "2026-12-01T21:00:00",
+    "IpAddress": "192.0.2.50",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 15,
+    "Username": "tom",
+    "LoginTime": "2026-12-01T14:00:00",
+    "IpAddress": "192.0.2.50",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 16,
+    "Username": "daniel",
+    "LoginTime": "2026-12-01T22:00:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 17,
+    "Username": "oliver",
+    "LoginTime": "2026-12-01T22:01:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 18,
+    "Username": "emily",
+    "LoginTime": "2026-12-01T22:02:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 19,
+    "Username": "harry",
+    "LoginTime": "2026-12-01T22:03:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 20,
+    "Username": "lucy",
+    "LoginTime": "2026-12-01T22:04:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 21,
+    "Username": "daniel",
+    "LoginTime": "2026-12-01T22:05:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 22,
+    "Username": "oliver",
+    "LoginTime": "2026-12-01T22:06:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 23,
+    "Username": "emily",
+    "LoginTime": "2026-12-01T22:07:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 24,
+    "Username": "harry",
+    "LoginTime": "2026-12-01T22:08:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  },
+  {
+    "RecordId": 25,
+    "Username": "lucy",
+    "LoginTime": "2026-12-01T22:09:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": true
+  },
+  {
+    "RecordId": 26,
+    "Username": "daniel",
+    "LoginTime": "2026-12-01T22:10:00",
+    "IpAddress": "192.0.2.60",
+    "IsSuccessful": false
+  }
+]
